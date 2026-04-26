@@ -1,0 +1,6 @@
+duckdb==1.2.2
+pandas==2.2.3
+jupyter==1.1.1
+jupyterlab==4.3.6
+ipykernel==6.29.5
+rich==13.9.4
